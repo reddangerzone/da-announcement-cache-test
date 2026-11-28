@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-11-28T21:15:20.182804+00:00",
+  "generated_at": "2026-11-28T21:30:33.107001+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -70,10 +70,6 @@
       "name": "Badbarbie"
     },
     {
-      "id": 4512330,
-      "name": "baranomos"
-    },
-    {
       "id": 4129769,
       "name": "BigG1213"
     },
@@ -84,10 +80,6 @@
     {
       "id": 3809635,
       "name": "Bredzioch"
-    },
-    {
-      "id": 4198959,
-      "name": "Brianthemidling"
     },
     {
       "id": 3117664,
@@ -278,6 +270,10 @@
       "name": "PapaBear"
     },
     {
+      "id": 4198959,
+      "name": "PeachyPrincess"
+    },
+    {
       "id": 4201343,
       "name": "Phat"
     },
@@ -342,7 +338,7 @@
   "awards_today": 28,
   "awards_event_total": 482,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-11-28T21:15:20.182804+00:00",
+  "awards_last_updated_at": "2026-11-28T21:30:33.107001+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
