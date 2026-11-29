@@ -1,5 +1,5 @@
 {
-  "mode": "awaiting_matchmaking",
+  "mode": "stale",
   "headline": "NEXT MATCHMAKING",
   "target_at": "2026-12-01T12:00:00+00:00",
   "opponent_name": null,
@@ -27,8 +27,8 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-11-28T23:45:17.088421+00:00",
-  "stale_reason": null,
+  "generated_at": "2026-11-29T00:00:25.702789+00:00",
+  "stale_reason": "Ranked-war API data was unavailable",
   "halloween_active": false,
   "chain_current": 0,
   "chain_target": 50000,
