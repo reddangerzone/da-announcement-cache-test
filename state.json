@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-11-29T06:00:23.120531+00:00",
+  "generated_at": "2026-11-29T06:15:18.299691+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -335,10 +335,10 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 3,
-  "awards_event_total": 442,
+  "awards_today": 4,
+  "awards_event_total": 443,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-11-29T06:00:23.120531+00:00",
+  "awards_last_updated_at": "2026-11-29T06:15:18.299691+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -347,13 +347,13 @@
       "awards": 1
     },
     {
-      "id": 4188960,
-      "name": "Ignaselis",
+      "id": 4129769,
+      "name": "BigG1213",
       "awards": 1
     },
     {
-      "id": 2308499,
-      "name": "Unkn",
+      "id": 4188960,
+      "name": "Ignaselis",
       "awards": 1
     }
   ]
