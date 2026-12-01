@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-01T06:30:29.519653+00:00",
+  "generated_at": "2026-12-01T06:45:27.759771+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -331,10 +331,10 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 10,
-  "awards_event_total": 355,
+  "awards_today": 12,
+  "awards_event_total": 357,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-01T06:30:29.519653+00:00",
+  "awards_last_updated_at": "2026-12-01T06:45:27.759771+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -343,13 +343,13 @@
       "awards": 2
     },
     {
-      "id": 4014455,
-      "name": "Babydadi",
-      "awards": 1
+      "id": 3973713,
+      "name": "OldmanGreen",
+      "awards": 2
     },
     {
-      "id": 4404877,
-      "name": "DeadlyAce",
+      "id": 4014455,
+      "name": "Babydadi",
       "awards": 1
     }
   ]
