@@ -1,5 +1,5 @@
 {
-  "mode": "stale",
+  "mode": "matched",
   "headline": "NEXT RANKED WAR",
   "target_at": "2026-12-05T17:00:00+00:00",
   "opponent_name": "Hello High",
@@ -27,8 +27,8 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-02T00:00:28.233699+00:00",
-  "stale_reason": "Ranked-war API data was unavailable",
+  "generated_at": "2026-12-02T00:15:19.798225+00:00",
+  "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
   "chain_target": 50000,
@@ -331,26 +331,10 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 22,
-  "awards_event_total": 367,
+  "awards_today": 0,
+  "awards_event_total": 341,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-01T23:45:17.122300+00:00",
+  "awards_last_updated_at": "2026-12-02T00:15:19.798225+00:00",
   "awards_first_day_partial": false,
-  "award_top_earners": [
-    {
-      "id": 4198959,
-      "name": "PeachyPrincess",
-      "awards": 3
-    },
-    {
-      "id": 4564563,
-      "name": "Lucannus",
-      "awards": 2
-    },
-    {
-      "id": 4558872,
-      "name": "Maj_saM",
-      "awards": 2
-    }
-  ]
+  "award_top_earners": []
 }
