@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-03T06:15:20.990540+00:00",
+  "generated_at": "2026-12-03T06:30:22.824701+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -331,10 +331,10 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 6,
-  "awards_event_total": 334,
+  "awards_today": 7,
+  "awards_event_total": 335,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-03T06:15:20.990540+00:00",
+  "awards_last_updated_at": "2026-12-03T06:30:22.824701+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -343,13 +343,13 @@
       "awards": 1
     },
     {
-      "id": 3219680,
-      "name": "George-Costanza",
+      "id": 4138328,
+      "name": "duca1989",
       "awards": 1
     },
     {
-      "id": 3254521,
-      "name": "LilaBerry",
+      "id": 3219680,
+      "name": "George-Costanza",
       "awards": 1
     }
   ]
