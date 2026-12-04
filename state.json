@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-04T10:45:17.529909+00:00",
+  "generated_at": "2026-12-04T11:00:42.127998+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -331,12 +331,17 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 9,
-  "awards_event_total": 337,
+  "awards_today": 12,
+  "awards_event_total": 340,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-04T10:45:17.529909+00:00",
+  "awards_last_updated_at": "2026-12-04T11:00:42.127998+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
+    {
+      "id": 4335708,
+      "name": "LyciumWalker",
+      "awards": 3
+    },
     {
       "id": 4430582,
       "name": "Utoch",
@@ -345,11 +350,6 @@
     {
       "id": 1653918,
       "name": "Badbarbie",
-      "awards": 1
-    },
-    {
-      "id": 4258558,
-      "name": "Charlietwerk",
       "awards": 1
     }
   ]
