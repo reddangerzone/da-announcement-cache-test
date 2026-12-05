@@ -1,5 +1,5 @@
 {
-  "mode": "matched",
+  "mode": "stale",
   "headline": "NEXT RANKED WAR",
   "target_at": "2026-12-05T17:00:00+00:00",
   "opponent_name": "Hello High",
@@ -27,8 +27,8 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-04T23:45:17.079280+00:00",
-  "stale_reason": null,
+  "generated_at": "2026-12-05T00:00:27.524483+00:00",
+  "stale_reason": "Ranked-war API data was unavailable",
   "halloween_active": false,
   "chain_current": 0,
   "chain_target": 50000,
