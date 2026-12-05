@@ -1,5 +1,5 @@
 {
-  "mode": "stale",
+  "mode": "matched",
   "headline": "NEXT RANKED WAR",
   "target_at": "2026-12-05T17:00:00+00:00",
   "opponent_name": "Hello High",
@@ -27,8 +27,8 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-05T00:00:27.524483+00:00",
-  "stale_reason": "Ranked-war API data was unavailable",
+  "generated_at": "2026-12-05T00:15:18.932644+00:00",
+  "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
   "chain_target": 50000,
@@ -331,25 +331,15 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 16,
-  "awards_event_total": 344,
+  "awards_today": 1,
+  "awards_event_total": 316,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-04T23:45:17.079280+00:00",
+  "awards_last_updated_at": "2026-12-05T00:15:18.932644+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
-      "id": 4335708,
-      "name": "LyciumWalker",
-      "awards": 3
-    },
-    {
-      "id": 4430582,
-      "name": "Utoch",
-      "awards": 2
-    },
-    {
-      "id": 1653918,
-      "name": "Badbarbie",
+      "id": 2172008,
+      "name": "Kerdzius",
       "awards": 1
     }
   ]
