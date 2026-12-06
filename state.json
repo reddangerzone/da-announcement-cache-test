@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-06T18:15:27.220866+00:00",
+  "generated_at": "2026-12-06T18:30:24.887074+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -331,10 +331,10 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 19,
-  "awards_event_total": 325,
+  "awards_today": 21,
+  "awards_event_total": 327,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-06T18:15:27.220866+00:00",
+  "awards_last_updated_at": "2026-12-06T18:30:24.887074+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -343,13 +343,13 @@
       "awards": 5
     },
     {
-      "id": 4223958,
-      "name": "iieell",
-      "awards": 2
+      "id": 4465166,
+      "name": "SmoothieJo",
+      "awards": 3
     },
     {
-      "id": 4396636,
-      "name": "MTXZerocool",
+      "id": 4223958,
+      "name": "iieell",
       "awards": 2
     }
   ]
