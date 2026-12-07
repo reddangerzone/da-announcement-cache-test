@@ -121,9 +121,11 @@ def build_training_summary(
                 delta = max(0, int(current_stat) - int(starting_stat))
                 stat_energy[STAT_LABELS[stat]] = delta
             if stat_energy:
-                favorite_stat, favorite_energy = max(
+                candidate_stat, candidate_energy = max(
                     stat_energy.items(), key=lambda item: (item[1], item[0])
                 )
+                if candidate_energy > 0:
+                    favorite_stat, favorite_energy = candidate_stat, candidate_energy
 
         rows.append({
             "id": player_id,
