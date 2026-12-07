@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-07T22:43:37.079625+00:00",
+  "generated_at": "2026-12-07T22:48:58.907669+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -60,10 +60,6 @@
     {
       "id": 3694167,
       "name": "Astryx"
-    },
-    {
-      "id": 4014455,
-      "name": "Babydadi"
     },
     {
       "id": 1653918,
@@ -242,10 +238,6 @@
       "name": "MeowztheCat"
     },
     {
-      "id": 2922097,
-      "name": "Mickblue"
-    },
-    {
       "id": 4055616,
       "name": "Mosiulosiu"
     },
@@ -276,6 +268,10 @@
     {
       "id": 4201343,
       "name": "Phat"
+    },
+    {
+      "id": 2922097,
+      "name": "Pheticus"
     },
     {
       "id": 2637921,
@@ -334,7 +330,7 @@
   "awards_today": 26,
   "awards_event_total": 325,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-07T22:43:37.079625+00:00",
+  "awards_last_updated_at": "2026-12-07T22:48:58.907669+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -379,6 +375,6 @@
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-07T22:43:37.079625+00:00",
+  "training_updated_at": "2026-12-07T22:48:58.907669+00:00",
   "training_stat_baseline_complete": true
 }
