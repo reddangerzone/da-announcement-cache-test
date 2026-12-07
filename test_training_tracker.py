@@ -45,3 +45,20 @@ def test_training_deltas_and_top_stat() -> None:
     assert summary.top_trainers[0]["energy"] == 130
     assert summary.top_trainers[0]["top_stat"] == "Defense"
 
+
+def test_roster_changes_do_not_erase_training_energy() -> None:
+    summary = build_training_summary(
+        energy_baseline={
+            1: {"name": "Departed", "gymenergy": 10_000},
+            2: {"name": "Trainer", "gymenergy": 100},
+        },
+        energy_snapshot={
+            2: {"name": "Trainer", "value": 350, "in_faction": True},
+        },
+        stat_baseline={},
+        stat_snapshots={},
+        started_at=datetime(2026, 12, 7, tzinfo=UTC),
+        now=datetime(2026, 12, 8, tzinfo=UTC),
+    )
+    assert summary.total_energy == 250
+
