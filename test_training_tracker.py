@@ -62,3 +62,21 @@ def test_roster_changes_do_not_erase_training_energy() -> None:
     )
     assert summary.total_energy == 250
 
+
+def test_zero_stat_deltas_remain_unlabelled() -> None:
+    summary = build_training_summary(
+        energy_baseline={1: {"name": "Trainer", "gymenergy": 100}},
+        energy_snapshot={1: {"name": "Trainer", "value": 200, "in_faction": True}},
+        stat_baseline={"stats": {
+            "gymstrength": {"1": 10}, "gymdefense": {"1": 10},
+            "gymspeed": {"1": 10}, "gymdexterity": {"1": 10},
+        }},
+        stat_snapshots={
+            "gymstrength": {1: {"value": 10}}, "gymdefense": {1: {"value": 10}},
+            "gymspeed": {1: {"value": 10}}, "gymdexterity": {1: {"value": 10}},
+        },
+        started_at=datetime(2026, 12, 7, tzinfo=UTC),
+        now=datetime(2026, 12, 8, tzinfo=UTC),
+    )
+    assert summary.top_trainers[0]["top_stat"] is None
+
