@@ -134,11 +134,10 @@ def build_training_summary(
         })
 
     rows.sort(key=lambda row: (-row["energy"], row["name"].casefold()))
-    total_energy = max(
-        0,
-        sum(int(row["value"]) for row in energy_snapshot.values())
-        - sum(int(row["gymenergy"]) for row in energy_baseline.values()),
-    )
+    # Sum member deltas rather than subtracting two roster-wide totals. The
+    # contributors endpoint is scoped to current members, so departures,
+    # arrivals, or reset counters must not erase energy already trained.
+    total_energy = sum(row["energy"] for row in rows)
     return TrainingSummary(
         total_energy=total_energy,
         top_trainers=tuple(rows[:maximum]),
