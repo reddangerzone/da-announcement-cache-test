@@ -52,12 +52,19 @@ class AnnouncementState:
     awards_last_updated_at: datetime | None = None
     awards_first_day_partial: bool = True
     award_top_earners: tuple[dict[str, Any], ...] = field(default_factory=tuple)
+    training_active: bool = False
+    training_energy_used: int = 0
+    training_top_trainers: tuple[dict[str, Any], ...] = field(default_factory=tuple)
+    training_started_at: datetime | None = None
+    training_updated_at: datetime | None = None
+    training_stat_baseline_complete: bool = False
 
     def to_dict(self) -> dict[str, Any]:
         record = asdict(self)
         for key in (
             "target_at", "generated_at", "chain_estimated_finish",
             "awards_tracking_started_at", "awards_last_updated_at",
+            "training_started_at", "training_updated_at",
         ):
             value = record[key]
             record[key] = value.isoformat() if value else None
@@ -65,4 +72,5 @@ class AnnouncementState:
         record["chain_members"] = list(self.chain_members)
         record["chain_top_hitters"] = list(self.chain_top_hitters)
         record["award_top_earners"] = list(self.award_top_earners)
+        record["training_top_trainers"] = list(self.training_top_trainers)
         return record

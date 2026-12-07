@@ -235,6 +235,11 @@ def event_stamp(event) -> str:
 
 
 def render(state: AnnouncementState, destination: Path, width: int = 900, height: int = 1200) -> None:
+    if state.training_active:
+        from render_training import render_training
+        render_training(state, destination, width, height)
+        return
+
     if state.halloween_active:
         from render_halloween import render_halloween
         render_halloween(state, destination, width, height)

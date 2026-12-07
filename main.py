@@ -27,6 +27,14 @@ from models import AnnouncementState, CalendarEvent
 from news_adapter import parse_ranked_war_news
 from render_image import render
 from state_engine import build_state, stale_state
+from training_tracker import (
+    STAT_KEYS,
+    build_training_summary,
+    load_energy_baseline,
+    load_stat_baseline,
+    parse_contributors,
+    save_stat_baseline,
+)
 
 
 def load_previous_state(path: Path) -> AnnouncementState | None:
@@ -50,6 +58,7 @@ def load_previous_state(path: Path) -> AnnouncementState | None:
         for key in (
             "target_at", "generated_at", "chain_estimated_finish",
             "awards_tracking_started_at", "awards_last_updated_at",
+            "training_started_at", "training_updated_at",
         ):
             if data.get(key):
                 data[key] = datetime.fromisoformat(data[key])
@@ -57,6 +66,7 @@ def load_previous_state(path: Path) -> AnnouncementState | None:
         data["faction_members"] = tuple(data.get("faction_members", ()))
         data["chain_top_hitters"] = tuple(data.get("chain_top_hitters", ()))
         data["award_top_earners"] = tuple(data.get("award_top_earners", ()))
+        data["training_top_trainers"] = tuple(data.get("training_top_trainers", ()))
         return AnnouncementState(events=events, **data)
     except (OSError, ValueError, KeyError, TypeError, json.JSONDecodeError):
         return None
@@ -165,6 +175,55 @@ def main() -> int:
         faction_id=int(config["faction_id"]),
     )
     state = replace(state, faction_members=faction_roster)
+
+    energy_baseline_path = PROJECT_ROOT / "training_energy_start.csv"
+    stat_baseline_path = PROJECT_ROOT / "training_stat_start.json"
+    training_active_until = datetime.fromisoformat(
+        config.get("training_active_until", "1970-01-01T00:00:00+00:00")
+    ).astimezone(UTC)
+    if energy_baseline_path.exists() and now <= training_active_until:
+        try:
+            energy_baseline, training_started_at = load_energy_baseline(energy_baseline_path)
+            energy_snapshot = parse_contributors(
+                api.get("faction_contributors", stats="gymenergy", cat="current") or {}
+            )
+            stat_snapshots = {
+                stat: parse_contributors(
+                    api.get("faction_contributors", stats=stat, cat="current") or {}
+                )
+                for stat in STAT_KEYS
+            }
+            stat_baseline = load_stat_baseline(stat_baseline_path)
+            if not stat_baseline and all(stat_snapshots.values()):
+                save_stat_baseline(
+                    stat_baseline_path,
+                    now=now,
+                    stat_snapshots=stat_snapshots,
+                )
+                stat_baseline = load_stat_baseline(stat_baseline_path)
+            if energy_snapshot:
+                training = build_training_summary(
+                    energy_baseline=energy_baseline,
+                    energy_snapshot=energy_snapshot,
+                    stat_baseline=stat_baseline,
+                    stat_snapshots=stat_snapshots,
+                    started_at=training_started_at,
+                    now=now,
+                )
+                state = replace(
+                    state,
+                    headline="TRAINING MONTH",
+                    training_active=True,
+                    training_energy_used=training.total_energy,
+                    training_top_trainers=training.top_trainers,
+                    training_started_at=training.started_at,
+                    training_updated_at=training.updated_at,
+                    training_stat_baseline_complete=training.stat_baseline_complete,
+                )
+            else:
+                print("Training contributor data unavailable; preserving normal announcement state")
+        except Exception as error:
+            print(f"Training tracker failed; preserving normal announcement state: {error}")
 
     tracker = load_tracker(tracker_output, now.year)
     event_started = halloween_event_started(torn_events, now)

@@ -24,6 +24,18 @@ beside the existing `api.py`.
 - Includes a password-protected Netlify leadership panel that commits control changes to GitHub.
 - Includes an hourly GitHub Actions workflow and manual-run button.
 - Refuses to replace the published output when ranked-war collection fails.
+- During the configured holiday training month, calculates live gym-energy use
+  from the immutable Rosti baseline snapshot, ranks the top three trainers, and
+  shows each leader's most-trained battle stat from four contributor counters.
+
+## Holiday training tracker
+
+`training_energy_start.csv` is the immutable per-member `gymenergy` snapshot
+captured at the beginning of training month. The first successful live run also
+creates `training_stat_start.json` from `gymstrength`, `gymdefense`, `gymspeed`,
+and `gymdexterity`; later runs subtract those values to identify each podium
+member's leading trained stat. The training panel remains active through
+`training_active_until` in `config.json`.
 
 ## Leadership panel deployment
 
