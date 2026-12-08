@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-08T02:00:36.125811+00:00",
+  "generated_at": "2026-12-08T02:15:16.778873+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -327,12 +327,17 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 2,
-  "awards_event_total": 306,
+  "awards_today": 4,
+  "awards_event_total": 308,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-08T02:00:36.125811+00:00",
+  "awards_last_updated_at": "2026-12-08T02:15:16.778873+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
+    {
+      "id": 2549781,
+      "name": "Jimbiscus",
+      "awards": 2
+    },
     {
       "id": 3935222,
       "name": "jimmyatemycat",
@@ -345,14 +350,21 @@
     }
   ],
   "training_active": true,
-  "training_energy_used": 33895,
+  "training_energy_used": 34495,
   "training_top_trainers": [
     {
       "id": 3973713,
       "name": "OldmanGreen",
-      "energy": 2020,
+      "energy": 2210,
       "top_stat": "Dexterity",
-      "top_stat_energy": 810
+      "top_stat_energy": 1000
+    },
+    {
+      "id": 4370545,
+      "name": "ChocolatePie",
+      "energy": 1670,
+      "top_stat": "Defense",
+      "top_stat_energy": 260
     },
     {
       "id": 2902025,
@@ -360,16 +372,9 @@
       "energy": 1670,
       "top_stat": null,
       "top_stat_energy": 0
-    },
-    {
-      "id": 1653918,
-      "name": "Badbarbie",
-      "energy": 1550,
-      "top_stat": "Dexterity",
-      "top_stat_energy": 300
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-08T02:00:36.125811+00:00",
+  "training_updated_at": "2026-12-08T02:15:16.778873+00:00",
   "training_stat_baseline_complete": true
 }
