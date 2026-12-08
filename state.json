@@ -1,6 +1,6 @@
 {
   "mode": "not_enlisted",
-  "headline": "NEXT ENLISTMENT",
+  "headline": "TRAINING MONTH",
   "target_at": null,
   "opponent_name": null,
   "opponent_id": null,
@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-08T00:00:28.034888+00:00",
+  "generated_at": "2026-12-08T00:15:15.987095+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -330,13 +330,35 @@
   "awards_today": 0,
   "awards_event_total": 304,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-08T00:00:28.034888+00:00",
+  "awards_last_updated_at": "2026-12-08T00:15:15.987095+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [],
-  "training_active": false,
-  "training_energy_used": 0,
-  "training_top_trainers": [],
-  "training_started_at": null,
-  "training_updated_at": null,
-  "training_stat_baseline_complete": false
+  "training_active": true,
+  "training_energy_used": 30460,
+  "training_top_trainers": [
+    {
+      "id": 3973713,
+      "name": "OldmanGreen",
+      "energy": 1700,
+      "top_stat": "Dexterity",
+      "top_stat_energy": 490
+    },
+    {
+      "id": 2902025,
+      "name": "Cptn_HellFire",
+      "energy": 1670,
+      "top_stat": null,
+      "top_stat_energy": 0
+    },
+    {
+      "id": 4370545,
+      "name": "ChocolatePie",
+      "energy": 1410,
+      "top_stat": null,
+      "top_stat_energy": 0
+    }
+  ],
+  "training_started_at": "2026-12-07T16:44:30+00:00",
+  "training_updated_at": "2026-12-08T00:15:15.987095+00:00",
+  "training_stat_baseline_complete": true
 }
