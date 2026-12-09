@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-09T20:00:22.092917+00:00",
+  "generated_at": "2026-12-09T20:15:20.215867+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -330,7 +330,7 @@
   "awards_today": 13,
   "awards_event_total": 321,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-09T20:00:22.092917+00:00",
+  "awards_last_updated_at": "2026-12-09T20:15:20.215867+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -350,7 +350,7 @@
     }
   ],
   "training_active": true,
-  "training_energy_used": 138730,
+  "training_energy_used": 139330,
   "training_top_trainers": [
     {
       "id": 3973713,
@@ -375,6 +375,6 @@
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-09T20:00:22.092917+00:00",
+  "training_updated_at": "2026-12-09T20:15:20.215867+00:00",
   "training_stat_baseline_complete": true
 }
