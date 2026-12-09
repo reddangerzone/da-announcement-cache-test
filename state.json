@@ -27,7 +27,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-09T21:30:23.979198+00:00",
+  "generated_at": "2026-12-09T21:45:30.923683+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -330,7 +330,7 @@
   "awards_today": 15,
   "awards_event_total": 323,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-09T21:30:23.979198+00:00",
+  "awards_last_updated_at": "2026-12-09T21:45:30.923683+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -350,7 +350,7 @@
     }
   ],
   "training_active": true,
-  "training_energy_used": 142080,
+  "training_energy_used": 142525,
   "training_top_trainers": [
     {
       "id": 3973713,
@@ -360,21 +360,21 @@
       "top_stat_energy": 4640
     },
     {
+      "id": 2840742,
+      "name": "Rosti",
+      "energy": 5495,
+      "top_stat": "Speed",
+      "top_stat_energy": 4495
+    },
+    {
       "id": 2902025,
       "name": "Cptn_HellFire",
       "energy": 5320,
       "top_stat": "Dexterity",
       "top_stat_energy": 3650
-    },
-    {
-      "id": 2922097,
-      "name": "Pheticus",
-      "energy": 5280,
-      "top_stat": "Speed",
-      "top_stat_energy": 4800
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-09T21:30:23.979198+00:00",
+  "training_updated_at": "2026-12-09T21:45:30.923683+00:00",
   "training_stat_baseline_complete": true
 }
