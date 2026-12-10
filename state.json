@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-10T18:00:26.061089+00:00",
+  "generated_at": "2026-12-10T18:15:18.931579+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -318,12 +318,17 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 10,
-  "awards_event_total": 316,
+  "awards_today": 11,
+  "awards_event_total": 317,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-10T18:00:26.061089+00:00",
+  "awards_last_updated_at": "2026-12-10T18:15:18.931579+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
+    {
+      "id": 2912692,
+      "name": "CosmicAce",
+      "awards": 1
+    },
     {
       "id": 2733982,
       "name": "DukeSilver",
@@ -333,15 +338,10 @@
       "id": 2481928,
       "name": "emi804",
       "awards": 1
-    },
-    {
-      "id": 3254521,
-      "name": "LilaBerry",
-      "awards": 1
     }
   ],
   "training_active": true,
-  "training_energy_used": 194920,
+  "training_energy_used": 196210,
   "training_top_trainers": [
     {
       "id": 3973713,
@@ -351,21 +351,21 @@
       "top_stat_energy": 6030
     },
     {
-      "id": 2922097,
-      "name": "Pheticus",
-      "energy": 6950,
-      "top_stat": "Speed",
-      "top_stat_energy": 6470
-    },
-    {
       "id": 2902025,
       "name": "Cptn_HellFire",
-      "energy": 6690,
+      "energy": 7090,
       "top_stat": "Dexterity",
-      "top_stat_energy": 5020
+      "top_stat_energy": 5420
+    },
+    {
+      "id": 2922097,
+      "name": "Pheticus",
+      "energy": 7000,
+      "top_stat": "Speed",
+      "top_stat_energy": 6520
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-10T18:00:26.061089+00:00",
+  "training_updated_at": "2026-12-10T18:15:18.931579+00:00",
   "training_stat_baseline_complete": true
 }
