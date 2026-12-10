@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-10T20:02:11.066197+00:00",
+  "generated_at": "2026-12-10T20:15:18.559810+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -318,10 +318,10 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 11,
-  "awards_event_total": 317,
+  "awards_today": 12,
+  "awards_event_total": 318,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-10T20:02:11.066197+00:00",
+  "awards_last_updated_at": "2026-12-10T20:15:18.559810+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -330,42 +330,42 @@
       "awards": 1
     },
     {
-      "id": 2733982,
-      "name": "DukeSilver",
+      "id": 4138328,
+      "name": "duca1989",
       "awards": 1
     },
     {
-      "id": 2481928,
-      "name": "emi804",
+      "id": 2733982,
+      "name": "DukeSilver",
       "awards": 1
     }
   ],
   "training_active": true,
-  "training_energy_used": 200595,
+  "training_energy_used": 201745,
   "training_top_trainers": [
     {
       "id": 2922097,
       "name": "Pheticus",
       "energy": 7280,
-      "top_stat": null,
-      "top_stat_energy": 0
+      "top_stat": "Speed",
+      "top_stat_energy": 6800
     },
     {
       "id": 3973713,
       "name": "OldmanGreen",
       "energy": 7270,
-      "top_stat": null,
-      "top_stat_energy": 0
+      "top_stat": "Dexterity",
+      "top_stat_energy": 6060
     },
     {
       "id": 2902025,
       "name": "Cptn_HellFire",
       "energy": 7090,
-      "top_stat": null,
-      "top_stat_energy": 0
+      "top_stat": "Dexterity",
+      "top_stat_energy": 5420
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-10T20:02:11.066197+00:00",
-  "training_stat_baseline_complete": false
+  "training_updated_at": "2026-12-10T20:15:18.559810+00:00",
+  "training_stat_baseline_complete": true
 }
