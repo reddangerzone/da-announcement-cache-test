@@ -7,8 +7,18 @@
   "war_id": null,
   "war_label": null,
   "notes": "Last war of the year. Will aim to term for transition into training month <3",
-  "events": [],
-  "generated_at": "2026-12-11T00:00:24.358227+00:00",
+  "events": [
+    {
+      "title": "Christmas town",
+      "starts_at": "2026-12-19T00:00:00+00:00",
+      "ends_at": "2026-12-31T23:59:59+00:00",
+      "description": "Torn's very own festive theme park opens its doors to the public, with citizens able to scour both official and player-created maps to search for treasure and avoid traps!",
+      "source": "torn",
+      "kind": "event",
+      "fixed_start_time": false
+    }
+  ],
+  "generated_at": "2026-12-11T00:15:21.160257+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -308,38 +318,44 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 0,
-  "awards_event_total": 300,
+  "awards_today": 1,
+  "awards_event_total": 301,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-11T00:00:24.358227+00:00",
+  "awards_last_updated_at": "2026-12-11T00:15:21.160257+00:00",
   "awards_first_day_partial": false,
-  "award_top_earners": [],
+  "award_top_earners": [
+    {
+      "id": 4558872,
+      "name": "Maj_saM",
+      "awards": 1
+    }
+  ],
   "training_active": true,
-  "training_energy_used": 212860,
+  "training_energy_used": 213580,
   "training_top_trainers": [
+    {
+      "id": 2840742,
+      "name": "Rosti",
+      "energy": 7745,
+      "top_stat": "Speed",
+      "top_stat_energy": 6745
+    },
     {
       "id": 3973713,
       "name": "OldmanGreen",
       "energy": 7590,
-      "top_stat": null,
-      "top_stat_energy": 0
-    },
-    {
-      "id": 2840742,
-      "name": "Rosti",
-      "energy": 7545,
-      "top_stat": null,
-      "top_stat_energy": 0
+      "top_stat": "Dexterity",
+      "top_stat_energy": 6380
     },
     {
       "id": 2922097,
       "name": "Pheticus",
       "energy": 7360,
-      "top_stat": null,
-      "top_stat_energy": 0
+      "top_stat": "Speed",
+      "top_stat_energy": 6880
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-11T00:00:24.358227+00:00",
-  "training_stat_baseline_complete": false
+  "training_updated_at": "2026-12-11T00:15:21.160257+00:00",
+  "training_stat_baseline_complete": true
 }
