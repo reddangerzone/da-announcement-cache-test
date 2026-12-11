@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-11T17:45:30.181899+00:00",
+  "generated_at": "2026-12-11T18:00:27.845937+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -318,12 +318,17 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 9,
-  "awards_event_total": 309,
+  "awards_today": 10,
+  "awards_event_total": 310,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-11T17:45:30.181899+00:00",
+  "awards_last_updated_at": "2026-12-11T18:00:27.845937+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
+    {
+      "id": 2172008,
+      "name": "Kerdzius",
+      "awards": 2
+    },
     {
       "id": 4558872,
       "name": "Maj_saM",
@@ -333,15 +338,10 @@
       "id": 4258558,
       "name": "Charlietwerk",
       "awards": 1
-    },
-    {
-      "id": 4092965,
-      "name": "Cyuber",
-      "awards": 1
     }
   ],
   "training_active": true,
-  "training_energy_used": 259490,
+  "training_energy_used": 259540,
   "training_top_trainers": [
     {
       "id": 3973713,
@@ -366,6 +366,6 @@
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-11T17:45:30.181899+00:00",
+  "training_updated_at": "2026-12-11T18:00:27.845937+00:00",
   "training_stat_baseline_complete": true
 }
