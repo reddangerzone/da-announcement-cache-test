@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-15T07:59:43.087773+00:00",
+  "generated_at": "2026-12-15T08:00:33.516227+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -347,25 +347,25 @@
       "id": 2922097,
       "name": "Pheticus",
       "energy": 18690,
-      "top_stat": "Speed",
-      "top_stat_energy": 18210
+      "top_stat": null,
+      "top_stat_energy": 0
     },
     {
       "id": 3973713,
       "name": "OldmanGreen",
       "energy": 17790,
-      "top_stat": "Dexterity",
-      "top_stat_energy": 10860
+      "top_stat": null,
+      "top_stat_energy": 0
     },
     {
       "id": 2902025,
       "name": "Cptn_HellFire",
       "energy": 15480,
-      "top_stat": "Dexterity",
-      "top_stat_energy": 7360
+      "top_stat": null,
+      "top_stat_energy": 0
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-15T07:59:43.087773+00:00",
-  "training_stat_baseline_complete": true
+  "training_updated_at": "2026-12-15T08:00:33.516227+00:00",
+  "training_stat_baseline_complete": false
 }
