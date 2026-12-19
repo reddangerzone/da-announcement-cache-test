@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-18T23:45:20.049430+00:00",
+  "generated_at": "2026-12-19T00:05:40.814929+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -322,30 +322,14 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 14,
-  "awards_event_total": 268,
+  "awards_today": 0,
+  "awards_event_total": 252,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-18T23:45:20.049430+00:00",
+  "awards_last_updated_at": "2026-12-19T00:05:40.814929+00:00",
   "awards_first_day_partial": false,
-  "award_top_earners": [
-    {
-      "id": 4558872,
-      "name": "Maj_saM",
-      "awards": 3
-    },
-    {
-      "id": 3219680,
-      "name": "George-Costanza",
-      "awards": 2
-    },
-    {
-      "id": 3996981,
-      "name": "Alexitobane",
-      "awards": 1
-    }
-  ],
+  "award_top_earners": [],
   "training_active": true,
-  "training_energy_used": 702505,
+  "training_energy_used": 703410,
   "training_top_trainers": [
     {
       "id": 2922097,
@@ -357,9 +341,9 @@
     {
       "id": 3973713,
       "name": "OldmanGreen",
-      "energy": 25190,
+      "energy": 25215,
       "top_stat": "Strength",
-      "top_stat_energy": 13120
+      "top_stat_energy": 13145
     },
     {
       "id": 2902025,
@@ -370,6 +354,6 @@
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-18T23:45:20.049430+00:00",
+  "training_updated_at": "2026-12-19T00:05:40.814929+00:00",
   "training_stat_baseline_complete": true
 }
