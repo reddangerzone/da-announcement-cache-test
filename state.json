@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-20T00:00:29.041347+00:00",
+  "generated_at": "2026-12-20T00:04:47.015214+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -322,38 +322,44 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 0,
-  "awards_event_total": 240,
+  "awards_today": 2,
+  "awards_event_total": 242,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-20T00:00:29.041347+00:00",
+  "awards_last_updated_at": "2026-12-20T00:04:47.015214+00:00",
   "awards_first_day_partial": false,
-  "award_top_earners": [],
+  "award_top_earners": [
+    {
+      "id": 4281041,
+      "name": "Eeyor3",
+      "awards": 2
+    }
+  ],
   "training_active": true,
-  "training_energy_used": 768370,
+  "training_energy_used": 768550,
   "training_top_trainers": [
     {
       "id": 2922097,
       "name": "Pheticus",
       "energy": 31370,
-      "top_stat": null,
-      "top_stat_energy": 0
+      "top_stat": "Speed",
+      "top_stat_energy": 21750
     },
     {
       "id": 3973713,
       "name": "OldmanGreen",
       "energy": 27140,
-      "top_stat": null,
-      "top_stat_energy": 0
+      "top_stat": "Strength",
+      "top_stat_energy": 15070
     },
     {
       "id": 2902025,
       "name": "Cptn_HellFire",
       "energy": 23630,
-      "top_stat": null,
-      "top_stat_energy": 0
+      "top_stat": "Defense",
+      "top_stat_energy": 14600
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-20T00:00:29.041347+00:00",
-  "training_stat_baseline_complete": false
+  "training_updated_at": "2026-12-20T00:04:47.015214+00:00",
+  "training_stat_baseline_complete": true
 }
