@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-22T17:15:23.346544+00:00",
+  "generated_at": "2026-12-22T17:30:24.639111+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -326,12 +326,17 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 13,
-  "awards_event_total": 236,
+  "awards_today": 14,
+  "awards_event_total": 237,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-22T17:15:23.346544+00:00",
+  "awards_last_updated_at": "2026-12-22T17:30:24.639111+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
+    {
+      "id": 4404877,
+      "name": "DeadlyAce",
+      "awards": 2
+    },
     {
       "id": 4178720,
       "name": "gnat_86",
@@ -341,15 +346,10 @@
       "id": 4564563,
       "name": "Lucannus",
       "awards": 2
-    },
-    {
-      "id": 4404877,
-      "name": "DeadlyAce",
-      "awards": 1
     }
   ],
   "training_active": true,
-  "training_energy_used": 930890,
+  "training_energy_used": 932740,
   "training_top_trainers": [
     {
       "id": 2922097,
@@ -368,12 +368,12 @@
     {
       "id": 2902025,
       "name": "Cptn_HellFire",
-      "energy": 28830,
+      "energy": 28880,
       "top_stat": "Defense",
-      "top_stat_energy": 19800
+      "top_stat_energy": 19850
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-22T17:15:23.346544+00:00",
+  "training_updated_at": "2026-12-22T17:30:24.639111+00:00",
   "training_stat_baseline_complete": true
 }
