@@ -1,6 +1,6 @@
 {
   "mode": "not_enlisted",
-  "headline": "TRAINING MONTH",
+  "headline": "NEXT ENLISTMENT",
   "target_at": null,
   "opponent_name": null,
   "opponent_id": null,
@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-23T17:45:25.315855+00:00",
+  "generated_at": "2026-12-23T18:00:28.653403+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -344,32 +344,10 @@
       "awards": 1
     }
   ],
-  "training_active": true,
-  "training_energy_used": 1000120,
-  "training_top_trainers": [
-    {
-      "id": 2922097,
-      "name": "Pheticus",
-      "energy": 40080,
-      "top_stat": "Speed",
-      "top_stat_energy": 21750
-    },
-    {
-      "id": 3973713,
-      "name": "OldmanGreen",
-      "energy": 35015,
-      "top_stat": "Strength",
-      "top_stat_energy": 22945
-    },
-    {
-      "id": 2902025,
-      "name": "Cptn_HellFire",
-      "energy": 30330,
-      "top_stat": "Defense",
-      "top_stat_energy": 21300
-    }
-  ],
-  "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-23T17:45:25.315855+00:00",
-  "training_stat_baseline_complete": true
+  "training_active": false,
+  "training_energy_used": 0,
+  "training_top_trainers": [],
+  "training_started_at": null,
+  "training_updated_at": null,
+  "training_stat_baseline_complete": false
 }
