@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-24T07:00:27.908250+00:00",
+  "generated_at": "2026-12-24T07:15:21.255977+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -322,10 +322,10 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 3,
-  "awards_event_total": 221,
+  "awards_today": 4,
+  "awards_event_total": 222,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-24T07:00:27.908250+00:00",
+  "awards_last_updated_at": "2026-12-24T07:15:21.255977+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -345,12 +345,12 @@
     }
   ],
   "training_active": true,
-  "training_energy_used": 1030190,
+  "training_energy_used": 1031330,
   "training_top_trainers": [
     {
       "id": 2922097,
       "name": "Pheticus",
-      "energy": 40790,
+      "energy": 41190,
       "top_stat": "Speed",
       "top_stat_energy": 21750
     },
@@ -370,6 +370,6 @@
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-24T07:00:27.908250+00:00",
+  "training_updated_at": "2026-12-24T07:15:21.255977+00:00",
   "training_stat_baseline_complete": true
 }
