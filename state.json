@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-24T15:45:27.047213+00:00",
+  "generated_at": "2026-12-24T16:00:52.735414+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -325,7 +325,7 @@
   "awards_today": 6,
   "awards_event_total": 224,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-24T15:45:27.047213+00:00",
+  "awards_last_updated_at": "2026-12-24T16:00:52.735414+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -345,12 +345,12 @@
     }
   ],
   "training_active": true,
-  "training_energy_used": 1050465,
+  "training_energy_used": 1051615,
   "training_top_trainers": [
     {
       "id": 2922097,
       "name": "Pheticus",
-      "energy": 42190,
+      "energy": 42510,
       "top_stat": "Speed",
       "top_stat_energy": 21750
     },
@@ -364,12 +364,12 @@
     {
       "id": 2811137,
       "name": "Sarge666",
-      "energy": 31830,
+      "energy": 31980,
       "top_stat": "Strength",
-      "top_stat_energy": 31330
+      "top_stat_energy": 31480
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-24T15:45:27.047213+00:00",
+  "training_updated_at": "2026-12-24T16:00:52.735414+00:00",
   "training_stat_baseline_complete": true
 }
