@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-25T04:00:26.452662+00:00",
+  "generated_at": "2026-12-25T04:15:25.270485+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -321,7 +321,7 @@
   "awards_today": 25,
   "awards_event_total": 240,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-25T04:00:26.452662+00:00",
+  "awards_last_updated_at": "2026-12-25T04:15:25.270485+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
@@ -341,7 +341,7 @@
     }
   ],
   "training_active": true,
-  "training_energy_used": 1075250,
+  "training_energy_used": 1075600,
   "training_top_trainers": [
     {
       "id": 2922097,
@@ -353,9 +353,9 @@
     {
       "id": 3973713,
       "name": "OldmanGreen",
-      "energy": 38465,
+      "energy": 38665,
       "top_stat": "Strength",
-      "top_stat_energy": 26395
+      "top_stat_energy": 26595
     },
     {
       "id": 2840742,
@@ -366,6 +366,6 @@
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-25T04:00:26.452662+00:00",
+  "training_updated_at": "2026-12-25T04:15:25.270485+00:00",
   "training_stat_baseline_complete": true
 }
