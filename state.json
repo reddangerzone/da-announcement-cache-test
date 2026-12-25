@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-25T05:45:23.426371+00:00",
+  "generated_at": "2026-12-25T06:00:27.646624+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -318,16 +318,16 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 34,
-  "awards_event_total": 249,
+  "awards_today": 36,
+  "awards_event_total": 251,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-25T05:45:23.426371+00:00",
+  "awards_last_updated_at": "2026-12-25T06:00:27.646624+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
     {
       "id": 4129769,
       "name": "BigG1213",
-      "awards": 3
+      "awards": 4
     },
     {
       "id": 4201343,
@@ -341,7 +341,7 @@
     }
   ],
   "training_active": true,
-  "training_energy_used": 1081735,
+  "training_energy_used": 1083070,
   "training_top_trainers": [
     {
       "id": 2922097,
@@ -366,6 +366,6 @@
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-25T05:45:23.426371+00:00",
+  "training_updated_at": "2026-12-25T06:00:27.646624+00:00",
   "training_stat_baseline_complete": true
 }
