@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-27T09:17:27.321006+00:00",
+  "generated_at": "2026-12-27T16:16:21.466782+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -318,54 +318,54 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 8,
-  "awards_event_total": 289,
+  "awards_today": 14,
+  "awards_event_total": 295,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-27T09:17:27.321006+00:00",
+  "awards_last_updated_at": "2026-12-27T16:16:21.466782+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
+    {
+      "id": 4258558,
+      "name": "Charlietwerk",
+      "awards": 3
+    },
+    {
+      "id": 4233569,
+      "name": "Myrixa",
+      "awards": 2
+    },
     {
       "id": 4129769,
       "name": "BigG1213",
       "awards": 1
-    },
-    {
-      "id": 4258558,
-      "name": "Charlietwerk",
-      "awards": 1
-    },
-    {
-      "id": 2130207,
-      "name": "Isaac3535",
-      "awards": 1
     }
   ],
   "training_active": true,
-  "training_energy_used": 1210215,
+  "training_energy_used": 1229970,
   "training_top_trainers": [
     {
       "id": 2922097,
       "name": "Pheticus",
-      "energy": 47980,
+      "energy": 49160,
       "top_stat": "Strength",
-      "top_stat_energy": 25750
+      "top_stat_energy": 26930
     },
     {
       "id": 3973713,
       "name": "OldmanGreen",
-      "energy": 43085,
+      "energy": 43485,
       "top_stat": "Strength",
       "top_stat_energy": 27045
     },
     {
       "id": 2840742,
       "name": "Rosti",
-      "energy": 37685,
+      "energy": 38110,
       "top_stat": "Speed",
-      "top_stat_energy": 36635
+      "top_stat_energy": 37060
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-27T09:17:27.321006+00:00",
+  "training_updated_at": "2026-12-27T16:16:21.466782+00:00",
   "training_stat_baseline_complete": true
 }
