@@ -18,7 +18,7 @@
       "fixed_start_time": false
     }
   ],
-  "generated_at": "2026-12-29T16:43:19.266977+00:00",
+  "generated_at": "2026-12-29T22:26:30.546128+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -318,12 +318,17 @@
     }
   ],
   "chain_top_hitters": [],
-  "awards_today": 19,
-  "awards_event_total": 300,
+  "awards_today": 21,
+  "awards_event_total": 302,
   "awards_tracking_started_at": "2026-10-26T00:13:44.382881+00:00",
-  "awards_last_updated_at": "2026-12-29T16:43:19.266977+00:00",
+  "awards_last_updated_at": "2026-12-29T22:26:30.546128+00:00",
   "awards_first_day_partial": false,
   "award_top_earners": [
+    {
+      "id": 3254521,
+      "name": "LilaBerry",
+      "awards": 3
+    },
     {
       "id": 4223958,
       "name": "iieell",
@@ -333,39 +338,34 @@
       "id": 3935222,
       "name": "jimmyatemycat",
       "awards": 2
-    },
-    {
-      "id": 3996981,
-      "name": "Alexitobane",
-      "awards": 1
     }
   ],
   "training_active": true,
-  "training_energy_used": 1355245,
+  "training_energy_used": 1370160,
   "training_top_trainers": [
     {
       "id": 2922097,
       "name": "Pheticus",
-      "energy": 53760,
+      "energy": 54190,
       "top_stat": "Strength",
-      "top_stat_energy": 31530
+      "top_stat_energy": 31960
     },
     {
       "id": 3973713,
       "name": "OldmanGreen",
-      "energy": 47695,
+      "energy": 48225,
       "top_stat": "Strength",
       "top_stat_energy": 27045
     },
     {
       "id": 2840742,
       "name": "Rosti",
-      "energy": 41775,
+      "energy": 42650,
       "top_stat": "Speed",
-      "top_stat_energy": 40725
+      "top_stat_energy": 41600
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2026-12-29T16:43:19.266977+00:00",
+  "training_updated_at": "2026-12-29T22:26:30.546128+00:00",
   "training_stat_baseline_complete": true
 }
