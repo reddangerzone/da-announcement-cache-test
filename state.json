@@ -18,7 +18,7 @@
       "fixed_start_time": true
     }
   ],
-  "generated_at": "2027-01-02T09:13:18.532690+00:00",
+  "generated_at": "2027-01-02T16:19:25.076057+00:00",
   "stale_reason": null,
   "halloween_active": false,
   "chain_current": 0,
@@ -321,31 +321,31 @@
   "awards_first_day_partial": true,
   "award_top_earners": [],
   "training_active": true,
-  "training_energy_used": 1560520,
+  "training_energy_used": 1573400,
   "training_top_trainers": [
     {
       "id": 2922097,
       "name": "Pheticus",
-      "energy": 61350,
+      "energy": 61880,
       "top_stat": "Strength",
-      "top_stat_energy": 39120
+      "top_stat_energy": 39650
     },
     {
       "id": 3973713,
       "name": "OldmanGreen",
-      "energy": 53885,
+      "energy": 54285,
       "top_stat": "Strength",
       "top_stat_energy": 27645
     },
     {
       "id": 2840742,
       "name": "Rosti",
-      "energy": 48425,
+      "energy": 48825,
       "top_stat": "Speed",
-      "top_stat_energy": 47375
+      "top_stat_energy": 47775
     }
   ],
   "training_started_at": "2026-12-07T16:44:30+00:00",
-  "training_updated_at": "2027-01-02T09:13:18.532690+00:00",
+  "training_updated_at": "2027-01-02T16:19:25.076057+00:00",
   "training_stat_baseline_complete": true
 }
